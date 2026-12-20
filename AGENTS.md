@@ -27,7 +27,8 @@ Work lands on `main` directly, without a pull request: its owner pushes
   wrong in all but one.
 - **An app's row is its GitHub description, word for word.** Symptom: a row
   that differs from `gh repo view`'s description.
-- **The apps are the released ones a visitor installs for themselves.** A game
-  of Games' is found in Games, and a library or a tool of ours is not promoted.
+- **The apps are Sente's own, released, that a visitor installs for themselves.**
+  Another's app we bring is not listed, a game of Games' is found in Games, and
+  a library or a tool of ours is not promoted.
 - **The banner is the website's**, `public/cards/banner.png` there, as a JPEG,
   and is never edited here.

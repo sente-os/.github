@@ -14,7 +14,6 @@ Native apps for real needs, designed to belong together.
 | [Markdown](https://github.com/sente-os/markdown) | A Markdown reader and editor for Haiku |
 | [Spotty](https://github.com/sente-os/spotty) | A desktop search and launcher for Haiku |
 | [Boffin](https://github.com/sente-os/boffin) | A local AI assistant for Haiku |
-| [Resonant Grand](https://github.com/sente-os/resonant_grand) | A concert grand piano for Haiku |
 
 ## Install
 
