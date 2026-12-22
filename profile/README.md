@@ -5,7 +5,7 @@ New apps, built on what BeOS and Haiku got right.
 | | |
 |---|---|
 | [Bento](https://github.com/sente-os/bento) | A software centre for Haiku |
-| [Flit](https://github.com/sente-os/flit) | A web browser for Haiku |
+| [Flit](https://github.com/sente-os/flit) | A web browser for Haiku, based on Ladybird |
 | [Ditty](https://github.com/sente-os/ditty) | A music player for Haiku |
 | [Kino](https://github.com/sente-os/kino) | A video player for Haiku |
 | [Telly](https://github.com/sente-os/telly) | An IPTV player for Haiku |
