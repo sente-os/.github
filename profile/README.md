@@ -1,6 +1,6 @@
-<img alt="Sente: a coherent desktop experience for Haiku" src="banner.jpg">
+<img alt="Sente: Modern. Coherent. Haiku." src="banner.jpg">
 
-Native apps for real needs, designed to belong together.
+New apps, built on what BeOS and Haiku got right.
 
 | | |
 |---|---|
