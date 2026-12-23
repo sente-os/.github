@@ -1,6 +1,6 @@
 <img alt="Sente: Modern. Coherent. Haiku." src="banner.jpg">
 
-New apps, built on what BeOS and Haiku got right.
+Native apps for real needs, designed to belong together.
 
 | | |
 |---|---|
